@@ -1,0 +1,13 @@
+.git
+.gitignore
+**/.idea
+**/.vscode
+**/*.log
+
+front-end/node_modules
+front-end/dist
+front-end/.angular
+
+back-end/target
+
+docs
